@@ -1,0 +1,12 @@
+cdsapi
+xarray
+netCDF4
+rioxarray
+rasterio
+numpy
+pandas
+scikit-learn
+torch
+matplotlib
+cartopy
+metpy
